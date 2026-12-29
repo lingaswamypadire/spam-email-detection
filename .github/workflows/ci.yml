@@ -28,7 +28,7 @@ jobs:
           python -m nltk.downloader stopwords wordnet punkt punkt_tab omw-1.4
 
       - name: Run ML and FastAPI test suite
-        run: pytest -v
+        run: python -m pytest -v
 
   frontend-build-and-test:
     runs-on: ubuntu-latest
