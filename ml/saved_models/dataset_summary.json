@@ -1,0 +1,166 @@
+{
+  "dataset_name": "Enron-Spam Email Dataset (spam_ham_dataset.csv)",
+  "dataset_type": "Email (Subject + Body)",
+  "cleaning": {
+    "raw_rows": 5171,
+    "missing_values": 0,
+    "empty_rows_removed": 16,
+    "duplicates_removed": 163,
+    "clean_rows": 4992,
+    "ham_count": 3531,
+    "spam_count": 1461,
+    "ham_percentage": 70.73,
+    "spam_percentage": 29.27
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_seed": 42,
+    "stratified": true,
+    "train_rows": 3993,
+    "train_ham": 2824,
+    "train_spam": 1169,
+    "test_rows": 999,
+    "test_ham": 707,
+    "test_spam": 292
+  },
+  "length_stats": {
+    "ham": {
+      "mean_word_count": 228.49,
+      "median_word_count": 126.0,
+      "mean_char_length": 985.9,
+      "median_char_length": 529.0
+    },
+    "spam": {
+      "mean_word_count": 238.14,
+      "median_word_count": 117.0,
+      "mean_char_length": 1239.51,
+      "median_char_length": 579.0
+    }
+  },
+  "top_tokens": {
+    "ham": [
+      {
+        "token": "ect",
+        "count": 13690
+      },
+      {
+        "token": "hou",
+        "count": 7174
+      },
+      {
+        "token": "enron",
+        "count": 6442
+      },
+      {
+        "token": "deal",
+        "count": 3468
+      },
+      {
+        "token": "gas",
+        "count": 2750
+      },
+      {
+        "token": "com",
+        "count": 2713
+      },
+      {
+        "token": "meter",
+        "count": 2704
+      },
+      {
+        "token": "subject",
+        "count": 2678
+      },
+      {
+        "token": "please",
+        "count": 2653
+      },
+      {
+        "token": "cc",
+        "count": 2324
+      },
+      {
+        "token": "hpl",
+        "count": 2291
+      },
+      {
+        "token": "pm",
+        "count": 2283
+      },
+      {
+        "token": "daren",
+        "count": 1837
+      },
+      {
+        "token": "thanks",
+        "count": 1760
+      },
+      {
+        "token": "corp",
+        "count": 1662
+      }
+    ],
+    "spam": [
+      {
+        "token": "com",
+        "count": 989
+      },
+      {
+        "token": "http",
+        "count": 981
+      },
+      {
+        "token": "company",
+        "count": 918
+      },
+      {
+        "token": "price",
+        "count": 709
+      },
+      {
+        "token": "www",
+        "count": 586
+      },
+      {
+        "token": "information",
+        "count": 517
+      },
+      {
+        "token": "font",
+        "count": 515
+      },
+      {
+        "token": "email",
+        "count": 506
+      },
+      {
+        "token": "td",
+        "count": 504
+      },
+      {
+        "token": "statement",
+        "count": 497
+      },
+      {
+        "token": "get",
+        "count": 491
+      },
+      {
+        "token": "please",
+        "count": 480
+      },
+      {
+        "token": "stock",
+        "count": 466
+      },
+      {
+        "token": "new",
+        "count": 427
+      },
+      {
+        "token": "may",
+        "count": 421
+      }
+    ]
+  }
+}
